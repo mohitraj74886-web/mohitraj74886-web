@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there! 👋 I'm Mohit
 
-<!--
-**mohitraj74886-web/mohitraj74886-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub! I love extracting actionable insights from data and building intelligent, data-driven solutions. 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a 3rd-year Computer Science (AI & ML) student. My core focus and studies revolve around Data Science, Machine Learning, Deep Learning, Computer Vision, and NLP. 
+
+
+Right now, I'm diving deep into **Generative AI**—experimenting with AI agents and building workflows using frameworks like **LangChain** and **LangGraph**. 
+
+### 🛠️ Some tools that I am familiar with:-
+
+*   **Gen AI & NLP:** LangChain, LangGraph, NLTK, SpaCy
+*   **Machine & Deep Learning:** PyTorch, TensorFlow, Keras, Scikit-Learn, XGBoost
+*   **Data Analysis & Viz:** Pandas, NumPy, Microsoft Power BI, Matplotlib, Seaborn
+*   **Deployment & Ops:** Docker, Flask, FastAPI, MLflow, Git & GitHub
+
